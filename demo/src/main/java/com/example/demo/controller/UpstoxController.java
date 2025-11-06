@@ -16,10 +16,12 @@ public class UpstoxController {
     @GetMapping("/info")
     public String getUpstoxDetails() {
 
-
+        System.out.println("------------------------------------------");
         UpstoxService s=new UpstoxService();
         System.out.println(s.getUpstoxInfo());
         return upstoxService.getUpstoxInfo();
+
+
     }
 
 }
